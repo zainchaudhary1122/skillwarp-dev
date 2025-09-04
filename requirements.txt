@@ -1,0 +1,11 @@
+django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+python-dotenv
+requests
+psycopg
+psycopg2-binary
+authlib
+django-eventstream
+django-phonenumber-field[phonenumbers]

@@ -1,0 +1,78 @@
+<head>
+    <title>New Organization Onboarded - SkillWarp</title>
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            background-color: #f4f6f9;
+        }
+        .container {
+            width: auto;
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+        }
+        .header {
+            background-color: #1a73e8;
+            color: #ffffff;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+        }
+        .content {
+            padding: 20px;
+            color: #333333;
+        }
+        .footer {
+            padding: 15px 20px;
+            font-size: 12px;
+            color: #777777;
+            background-color: #f9f9f9;
+            border-radius: 0 0 8px 8px;
+            text-align: center;
+        }
+        a.button {
+            display: inline-block;
+            padding: 10px 18px;
+            margin: 15px 0;
+            background-color: #1a73e8;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>🚀 New Organization Onboarded</h2>
+        </div>
+        <div class="content">
+            <p>Hello Admin,</p>
+            <p>A new organization has successfully been onboarded onto <strong>SkillWarp</strong>.</p>
+
+            <h3>Organization Details:</h3>
+            <ul>
+                <li><strong>Name:</strong> {{org.orgName}}</li>
+                <li><strong>Email:</strong> {{org.orgEmail}}</li>
+                <li><strong>Region:</strong> {{org.orgRegion}}, {{org.orgCountry}}</li>
+                <li><strong>Admin Name:</strong> {{org.orgAdminName}}</li>
+                <li><strong>Support Email:</strong> {{org.orgSupportEmail}}</li>
+                <li><strong>Admin Phone:</strong> {{org.orgAdminPhone}}</li>
+                <li><strong>Admin Gender:</strong> {{org.orgAdminGender}}</li>
+            </ul>
+
+            <p>You can review this organization and manage their profile from the Admin Panel:</p>
+            <p><a href="{{admin_panel_link}}" class="button">View in Admin Panel</a></p>
+
+            <p>Best Regards,<br><strong>The SkillWarp System</strong></p>
+        </div>
+        <div class="footer">
+            <p>This is an automated message from SkillWarp. Please do not reply.</p>
+        </div>
+    </div>
+</body>

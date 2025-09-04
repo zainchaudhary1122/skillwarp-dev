@@ -1,0 +1,69 @@
+<head>
+    <title>Organization Onboarding Submitted - SkillWarp</title>
+    <style type="text/css">
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            background-color: #f4f6f9;
+        }
+        .container {
+            width: auto;
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+        }
+        .header {
+            background-color: #1a73e8;
+            color: #ffffff;
+            padding: 15px 20px;
+            border-radius: 8px 8px 0 0;
+        }
+        .content {
+            padding: 20px;
+            color: #333333;
+        }
+        .footer {
+            padding: 15px 20px;
+            font-size: 12px;
+            color: #777777;
+            background-color: #f9f9f9;
+            border-radius: 0 0 8px 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>✅ Onboarding Submitted Successfully</h2>
+        </div>
+        <div class="content">
+            <p>Dear <strong>{{org.orgAdminName}}</strong>,</p>
+            <p>Thank you for submitting your organization’s onboarding details to <strong>SkillWarp</strong>.</p>
+
+            <p>We have successfully received the following details:</p>
+            <ul>
+                <li><strong>Organization:</strong> {{org.orgName}}</li>
+                <li><strong>Email:</strong> {{org.orgEmail}}</li>
+                <li><strong>Region:</strong> {{org.orgRegion}}, {{org.orgCountry}}</li>
+                <li><strong>Admin Name:</strong> {{org.orgAdminName}}</li>
+                <li><strong>Admin Phone:</strong> {{org.orgAdminPhone}}</li>
+            </ul>
+
+            <p>The SkillWarp team will review your submission and reach out to you soon with the next steps to complete your onboarding.</p>
+
+<!--            <p>If you have any questions in the meantime, please contact us at-->
+<!--               <a href="mailto:{{org.orgSupportEmail}}">{{orgSupportEmail}}</a>.</p>-->
+
+            <p>Best Regards,<br><strong>The SkillWarp Team</strong></p>
+        </div>
+        <div class="footer">
+            <p>This is an automated confirmation from SkillWarp. Please do not reply directly to this email.</p>
+        </div>
+    </div>
+</body>
